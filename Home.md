@@ -1,2 +1,4 @@
+# MyHappy
 Welcome to the myhappy wiki!
-[MyHappy](myhappy.ch/)
+
+Link: [MyHappy](myhappy.ch/)
